@@ -1,7 +1,8 @@
-/*Name: Gaby Malaka
-Date: 11-19-26
-Assignment: SDC320 Lab Project Week 2
-Description: interface defining a standard display contact for rolodex records.
+/*
+Name: Gaby Malaka
+Date: 11/28/2026
+Assignment: SDC320 Lab Project Week 3
+Description: Interface defining a standard display contact for Rolodex records.
 */
 //INTERFACE CREATION: defines contract for displaying object details
 public interface IDisplayable
