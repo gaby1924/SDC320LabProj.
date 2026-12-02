@@ -1,7 +1,7 @@
 /*
 Name: Gabriela Malaka
-Date: 11/12/2026
-Assignment: SDC320 LAB PROJECT
+Date: 12/02/2026
+Assignment: SDC320 LAB PROJECT Week 4
 Description: This file contains the code for displaying the menu
 of the Rolodex/Contact Management application. The menu consists of several
 options for the user to select from:
@@ -16,7 +16,7 @@ public class Menu
     public void DisplayMenu()
     {
         Console.WriteLine("--------------------------------------");
-        Console.WriteLine("SDC320 LAB PROJECT - WEEK 1");
+        Console.WriteLine("SDC320 LAB PROJECT - WEEK 4");
         Console.WriteLine("Rolodex Application by Gabriela Malaka");
         Console.WriteLine("--------------------------------------");
         Console.WriteLine("\nWelcome to the Rolodex Application");
