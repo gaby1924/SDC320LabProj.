@@ -1,7 +1,12 @@
 /*
 Name: Gabriela Malaka
+<<<<<<< HEAD
 Date: 12/02/2026
 Assignment: SDC320 LAB PROJECT - WEEK 4
+=======
+Date: 11/28/2026
+Assignment: SDC320 LAB PROJECT Week 3
+>>>>>>> 0977f03966c6d37fdc00f9dbeccf9483e85b791c
 Description: This file contains the code for removing a contact
 from the Rolodex/Contact Management application. The user can select
 which contact to be permanently deleted from the Rolodex.

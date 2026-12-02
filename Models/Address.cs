@@ -1,7 +1,12 @@
 /*
 Name: Gabriela Malaka
+<<<<<<< HEAD
 Date: 12/02/2026
 Assignment: SDC320 LAB PROJECT - WEEK 4
+=======
+Date: 11/12/2026
+Assignment: SDC320 LAB PROJECT - WEEK 1
+>>>>>>> 0977f03966c6d37fdc00f9dbeccf9483e85b791c
 Description: This file represents a physical address. Used to demonstrate 
 composition within the Contact class hierarchy.
 */

@@ -1,7 +1,12 @@
 /*
 Name: Gabriela Malaka
+<<<<<<< HEAD
 Date: 12/02/2026
 Assignment: SDC320 LAB PROJECT - WEEK 4
+=======
+Date: 11/28/2026
+Assignment: SDC320 LAB PROJECT Week 3
+>>>>>>> 0977f03966c6d37fdc00f9dbeccf9483e85b791c
 Description: Abstract base class for all Rolodex CRUD operations inside the Operations folder.
 Provides shared protected access to the contact collection and input/search helpers.
 */

@@ -1,8 +1,18 @@
 {
   "version": 2,
-  "dgSpecHash": "wI6SSHkkSlU=",
+  "dgSpecHash": "X3Vz5jWwNKg=",
   "success": true,
   "projectFilePath": "C:\\Users\\gabri\\Documents\\SDC320Lab\\SDC320Lab.csproj",
   "expectedPackageFiles": [],
-  "logs": []
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Warning",
+      "message": "Problem reading the cache file C:\\Users\\gabri\\Documents\\SDC320Lab\\obj\\project.nuget.cache : '<' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 2 | BytePositionInLine: 0.",
+      "projectPath": "C:\\Users\\gabri\\Documents\\SDC320Lab\\SDC320Lab.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\gabri\\Documents\\SDC320Lab\\SDC320Lab.csproj",
+      "targetGraphs": []
+    }
+  ]
 }
